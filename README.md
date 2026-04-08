@@ -4,7 +4,7 @@ I'm currently studying to become an **Information and Cybersecurity Specialist**
 
 ---
 
-## 🛠️ My Courses & Focus Areas
+## My Courses & Focus Areas
 - Information Security & Law  
 - Network Security  
 - Scripting & Automation  
@@ -17,7 +17,7 @@ I'm currently studying to become an **Information and Cybersecurity Specialist**
 
 ---
 
-## 💻 Skills I'm Building
+## Skills I'm Building
 - **Information Security & Governance:** ISO 27000, risk analysis, GDPR  
 - **Network Security:** Segmentation, firewalls, VPNs, certificate management  
 - **Automation & Scripting:** Python automation, vulnerability scanning  
@@ -29,6 +29,6 @@ I'm currently studying to become an **Information and Cybersecurity Specialist**
 
 ---
 
-## 🌱 What I'm Learning
+## What I'm Learning
 I'm continuously diving deeper into **ethical hacking, incident response, and cloud security**, while exploring how AI can improve threat detection and automation in security operations.  
 
